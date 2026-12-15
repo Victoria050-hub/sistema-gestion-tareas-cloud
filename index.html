@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gestión de Tareas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1>Mi Gestor de Tareas</h1>
+        <p>Organiza tus actividades fácilmente</p>
+
+        <div class="formulario">
+            <input
+                type="text"
+                id="nuevaTarea"
+                placeholder="Escribe una nueva tarea..."
+            >
+            <button id="btnAgregar">Agregar tarea</button>
+        </div>
+
+        <h2>Mis tareas</h2>
+        <ul id="listaTareas"></ul>
+
+        <p id="contador">Tareas pendientes: 0</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
